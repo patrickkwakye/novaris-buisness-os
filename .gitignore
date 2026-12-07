@@ -1,0 +1,42 @@
+# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Tauri
+src-tauri/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.key
+secrets/
+secrets.*
+
+# Databases and runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
+backups/
+logs/
+
+# IDE and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db

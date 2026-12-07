@@ -1,0 +1,5 @@
+# Development-only overrides. Do not expose this configuration to the public internet.
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
