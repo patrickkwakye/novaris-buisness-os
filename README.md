@@ -93,6 +93,10 @@ dotnet test backend/Novaris.sln
 
 The initial solution contains only a minimal scaffold. A successful build does not mean business functionality is implemented.
 
+## AI coding assistant
+
+Read `AGENTS.md` before using an AI coding assistant. The full reusable prompt is in `docs/AI_CODING_ASSISTANT_MASTER_PROMPT.md` and the delivery process is in `docs/DEVELOPMENT_WORKFLOW.md`.
+
 ## Engineering workflow
 
 1. Read `MEMORY.md`, `BUILD_STATUS.md`, `DECISIONS.md` and the relevant backlog item.
